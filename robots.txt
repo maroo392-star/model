@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://model-1u4.pages.dev/sitemap.xml

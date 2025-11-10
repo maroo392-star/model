@@ -1,0 +1,227 @@
+[
+    {
+        "path": "404.html",
+        "type": "file",
+        "md5": "48d6a2652976ae5082c790ffb880db76"
+    },
+    {
+        "path": "assets",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/css",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/css/editor.css",
+        "type": "file",
+        "md5": "4202808df745f2ac7ab250606fa0d272"
+    },
+    {
+        "path": "/assets/css/main.css",
+        "type": "file",
+        "md5": "fa238f48f9a2ab93b0c59a116e831bca"
+    },
+    {
+        "path": "/assets/css/style.css",
+        "type": "file",
+        "md5": "11bee19e86e8eda2cf9a60efd975666d"
+    },
+    {
+        "path": "assets/dynamic",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "assets/js",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/js/scripts.js",
+        "type": "file",
+        "md5": "e9e5c3efbaa696d1490988cf5b30e23b"
+    },
+    {
+        "path": "/assets/js/scripts.min.js",
+        "type": "file",
+        "md5": "700105c316933a8202041b6415abb233"
+    },
+    {
+        "path": "/assets/js/svg-fix.js",
+        "type": "file",
+        "md5": "9b7d020c55e2b4f77ab40c97f88f9ff4"
+    },
+    {
+        "path": "/assets/js/svg-map.js",
+        "type": "file",
+        "md5": "ff4392540fcf4c3d3f5e03806e112816"
+    },
+    {
+        "path": "assets/svg",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/assets/svg/svg-map.svg",
+        "type": "file",
+        "md5": "cf04dfd5c3cc64e0be44692fe7d976a6"
+    },
+    {
+        "path": "authors",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/myr",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/myr/index.html",
+        "type": "file",
+        "md5": "87288151e9d1e17aade64365e71d8c02"
+    },
+    {
+        "path": "feed.json",
+        "type": "file",
+        "md5": "3e553a32c57b950ed71206859b27c033"
+    },
+    {
+        "path": "feed.xml",
+        "type": "file",
+        "md5": "f28be2b0637279b3ffe0916c0add9183"
+    },
+    {
+        "path": "index.html",
+        "type": "file",
+        "md5": "569222b3901c4ff12de40472710233f6"
+    },
+    {
+        "path": "learn-quran-a-complete-guide-to-master-the-holy-quran-online-with-confidence",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-a-complete-guide-to-master-the-holy-quran-online-with-confidence/index.html",
+        "type": "file",
+        "md5": "b7763c0257081fd298315850649cf725"
+    },
+    {
+        "path": "learn-quran-your-guide-to-mastering-the-holy-quran-with-confidence-and-understanding",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-your-guide-to-mastering-the-holy-quran-with-confidence-and-understanding/index.html",
+        "type": "file",
+        "md5": "06bfd6da6c24ff597103b8cb405e80f8"
+    },
+    {
+        "path": "learn-quran-your-path-to-understanding-and-reciting-the-book-of-allah-with-excellence",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/learn-quran-your-path-to-understanding-and-reciting-the-book-of-allah-with-excellence/index.html",
+        "type": "file",
+        "md5": "3a062a5b857db842335d0a75b720cd1e"
+    },
+    {
+        "path": "media",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "media/website",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/download-8.png",
+        "type": "file",
+        "md5": "3c63e7673ed116419ab3b09236192f7b"
+    },
+    {
+        "path": "media/website/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/website/responsive/download-8-2xl.png",
+        "type": "file",
+        "md5": "0eef55a324a15189dff66aed92774c01"
+    },
+    {
+        "path": "/media/website/responsive/download-8-lg.png",
+        "type": "file",
+        "md5": "0eef55a324a15189dff66aed92774c01"
+    },
+    {
+        "path": "/media/website/responsive/download-8-md.png",
+        "type": "file",
+        "md5": "0eef55a324a15189dff66aed92774c01"
+    },
+    {
+        "path": "/media/website/responsive/download-8-sm.png",
+        "type": "file",
+        "md5": "0eef55a324a15189dff66aed92774c01"
+    },
+    {
+        "path": "/media/website/responsive/download-8-xl.png",
+        "type": "file",
+        "md5": "0eef55a324a15189dff66aed92774c01"
+    },
+    {
+        "path": "/media/website/responsive/download-8-xs.png",
+        "type": "file",
+        "md5": "0eef55a324a15189dff66aed92774c01"
+    },
+    {
+        "path": "quran-reading-classes-online-a-modern-gateway-to-mastering-quran-recitation",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-reading-classes-online-a-modern-gateway-to-mastering-quran-recitation/index.html",
+        "type": "file",
+        "md5": "53b4e1ac89dd188b0061e1c3c5400668"
+    },
+    {
+        "path": "quran-reading-classes-online-learn-to-read-the-quran-with-accuracy-and-spiritual-understanding",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/quran-reading-classes-online-learn-to-read-the-quran-with-accuracy-and-spiritual-understanding/index.html",
+        "type": "file",
+        "md5": "5f9a99988359259d31cd7fc7233547f1"
+    },
+    {
+        "path": "robots.txt",
+        "type": "file",
+        "md5": "d3c7feea3ceccc3ec01e894249e20a57"
+    },
+    {
+        "path": "sitemap.xml",
+        "type": "file",
+        "md5": "1525d7aab1b9ad170a6bd5133cd97775"
+    },
+    {
+        "path": "sitemap.xsl",
+        "type": "file",
+        "md5": "03c2f9a7fdcc46ff05c435907614a0b8"
+    },
+    {
+        "path": "tags",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/tags/index.html",
+        "type": "file",
+        "md5": "3e5a93102eba155f8605c57187ae00ec"
+    }
+]
